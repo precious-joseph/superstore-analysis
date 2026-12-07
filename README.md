@@ -26,6 +26,7 @@ and product insights that can help the business make better decisions.
 - Sales grew consistently year over year, with the biggest jump between 2016 and 2017
 - **Standard Class** is the most used shipping method, accounting for 59.8% of all orders
 
+## Project Structure
 superstore-analysis/
 │
 ├── README.md
@@ -47,4 +48,4 @@ currently seeking entry-level data analyst roles where I can apply my analytical
 skills to solve real business problems.
 
 
-## Project Structure
+
