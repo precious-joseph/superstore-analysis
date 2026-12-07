@@ -29,18 +29,19 @@ and product insights that can help the business make better decisions.
 ## Project Structure
 superstore-analysis/
 │
-├── README.md
+├── README.md             
+├── data/
+│   └── train.csv.zip      
 ├── excel/
-│ └── Week_1_Project_Superstore_Analysis.xlsm
+│   └── Week_1_Project.xlsm
 ├── sql/
-│ └── Week_2_SQL_Business_Analysis.docx
+│   └── Week_2_Project.docx
 ├── python/
-│ ├── Week_3_Project_Precious_Joseph.ipynb
-│ └── Week_4_Project_Precious_Joseph.ipynb
+│   └── Week_3_Project.ipynb
+│   └── Week_4_Project.ipynb
 └── reports/
-├── Week_3_Dashboard_Precious_Joseph.pdf
-└── Week_4_Report_Precious_Joseph.xlsx
-
+    └── Week_3_Dashboard.pdf
+    └── Week_4_Report.xlsx
 
 ## About Me
 I am Precious Joseph, a data analyst with skills in Excel, SQL, Python, and Power BI,
